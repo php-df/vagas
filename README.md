@@ -8,6 +8,8 @@
 
 Repositório destinado a divulgação de vagas, templates, guias e orientação sobre como divulgar vagas PHP mantido comunidade PHPDF.
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/php-df/vagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 ## Templates
 
 - [Template para divulgação do repositório](./templates/divulgacao_repositorio.md)
